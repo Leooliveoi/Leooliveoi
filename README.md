@@ -1,6 +1,6 @@
 <!-- Header Visual -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F1C1C,50:2D2926,100:FF751F&height=170&section=header&text=Leonardo%20de%20Oliveira%20Oi&fontSize=38&fontColor=FFFFFF&fontAlignY=35&desc=Pentester%20%26%20OffSec%20Specialist%20%7C%20Threat%20Hunter%20%26%20IR%20%7C%20Professor%20%40%20FIAP%20%7C%20Founder%20%40%20OiSecurity&descAlignY=58&descSize=14" width="100%" alt="Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F1C1C,50:2D2926,100:FF751F&height=170&section=header&text=Leonardo%20de%20Oliveira%20Oi&fontSize=38&fontColor=FFFFFF&fontAlignY=35&desc=Pentester%20%7C%20OffSec%20Specialist%20%7C%20Threat%20Hunter%20%7C%20Professor%20FIAP%20%7C%20Founder%20OiSecurity&descAlignY=58&descSize=14" width="100%" alt="Header" />
 </div>
 
 <!-- Typing Subtitle -->
