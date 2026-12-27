@@ -16,7 +16,7 @@
 <table>
   <tr>
     <td width="28%" align="center" valign="middle">
-      <img src="assets/profile.jpg" width="210" style="border-radius: 16px; border: 2px solid #FF751F;" alt="Leonardo de Oliveira Oi" />
+      <img src="profile.png" width="210" style="border-radius: 16px; border: 2px solid #FF751F;" alt="Leonardo de Oliveira Oi" />
       <br/><br/>
       <a href="https://linkedin.com/in/leonardooliveoi"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
       <a href="https://oisecurity.co"><img src="https://img.shields.io/badge/OiSecurity-FF751F?style=for-the-badge&logo=shield&logoColor=white" alt="OiSecurity"/></a>
